@@ -10,3 +10,5 @@ Guest login-
 username: user@test.com,
 password: user123
 
+
+![](https://github.com/ietvijay/serverlessapp-aws-angular-jwt/blob/master/ServerLessApp.png)
